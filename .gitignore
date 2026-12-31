@@ -1,0 +1,28 @@
+# Python & Virtual Environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datasets, Hugging Face Outputs & Model Checkpoints (tránh đẩy file nặng lên GitHub)
+data/
+results/
+checkpoints/
+outputs/
+finetuned_*/
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.tar.gz
+*.zip
+
+# Caching & Tracking
+.cache/
+hf_cache/
+wandb/
+
+# OS files
+.DS_Store
+Thumbs.db

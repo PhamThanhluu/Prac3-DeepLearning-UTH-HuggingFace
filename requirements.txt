@@ -1,0 +1,11 @@
+torch
+transformers>=4.46
+datasets>=3.0
+evaluate
+accelerate>=0.26
+scikit-learn
+tensorboard
+matplotlib
+pandas
+numpy
+jupyter
